@@ -1,5 +1,18 @@
 [
   {
+    "name": "nutanix-infra-platform",
+    "description": "Nutanix Infrastructure Automation & Monitoring Platform \u2014 AHV VM lifecycle automation (FastAPI + mock Prism), Terraform IaC, Prometheus/Grafana monitoring, Kubernetes deployment, hybrid AWS+Nutanix, and disaster recovery. Python \u00b7 FastAPI \u00b7 Terraform \u00b7 Docker \u00b7 Kubernetes.",
+    "html_url": "https://github.com/adnanphp/nutanix-infra-platform",
+    "homepage": null,
+    "language": "Python",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "updated_at": "2026-12-10T16:50:20Z",
+    "pushed_at": "2026-12-12T18:42:16Z",
+    "archived": false
+  },
+  {
     "name": "adnanphp.github.io",
     "description": null,
     "html_url": "https://github.com/adnanphp/adnanphp.github.io",
@@ -9,7 +22,7 @@
     "stargazers_count": 0,
     "forks_count": 0,
     "updated_at": "2026-11-09T11:07:35Z",
-    "pushed_at": "2026-11-30T13:10:41Z",
+    "pushed_at": "2026-12-07T12:54:30Z",
     "archived": false
   },
   {
